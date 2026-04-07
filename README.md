@@ -26,15 +26,25 @@ XGBoost with Optuna hyperparameter tuning currently gives the best performance.
 
 ## Citation
 
+If you use this repository or dataset, please cite:
+
+Yao Yan, Walter Reade, Elizabeth Park.
+**Predicting Irrigation Need.**
+Kaggle, 2026.
+https://kaggle.com/competitions/playground-series-s6e4
+
+BibTeX:
+
 ```
 @misc{playground-series-s6e4,
-    author = {Yao Yan, Walter Reade, Elizabeth Park},
-    title = {Predicting Irrigation Need},
-    year = {2026},
-    howpublished = {https://kaggle.com/competitions/playground-series-s6e4},
-    note = {Kaggle}
+  author = {Yao Yan and Walter Reade and Elizabeth Park},
+  title = {Predicting Irrigation Need},
+  year = {2026},
+  howpublished = {https://kaggle.com/competitions/playground-series-s6e4},
+  note = {Kaggle}
 }
 ```
+
 
 ## Acknowledgments
 
